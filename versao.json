@@ -1,0 +1,14 @@
+{
+  "versao": "0.4.6",
+  "windows": {
+    "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS-Desktop-Windows.zip",
+    "sha256": "3e0abe24be2842a1b44216d2386f1fdd8411473c6ef4fb0b756d79e10514dfb6"
+  },
+  "android": {
+    "versionCode": 6,
+    "versao": "0.4.4",
+    "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS.apk",
+    "sha256": "9e0e99d37d6027c7fc830211fba1545d6cf218679c69b1b5be4cdf0d250779d7"
+  },
+  "notas": "Computador 0.4.6: o JARVIS agora tem memória de verdade (guarda o que você pedir para lembrar e a conversa). Celular 0.4.4."
+}
