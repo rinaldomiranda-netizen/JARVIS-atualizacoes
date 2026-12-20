@@ -1,14 +1,14 @@
 {
-  "versao": "0.7.5",
+  "versao": "0.7.6",
   "windows": {
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS-Desktop-Windows.zip",
-    "sha256": "1f54ab3d800c80ac9140de562d5a77dc481a5bd70382f005c9ee3d32753dd49c"
+    "sha256": "a9476032783ce349de81e66ff84b0f5144129016aff5c3da9decacd4efca0a0c"
   },
   "android": {
-    "versionCode": 26,
-    "versao": "0.7.5",
+    "versionCode": 27,
+    "versao": "0.7.6",
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS.apk",
-    "sha256": "1572c512752241405b6f585afaf16076172d7e6b2abe0fe0cb23ab22ae45bb25"
+    "sha256": "590e83255f63c3de7019a9fcde631e1a2e11c08af4eac000ee08f7e01421f8e5"
   },
-  "notas": "Computador 0.7.5 e celular 0.7.5."
+  "notas": "Computador 0.7.6 e celular 0.7.6."
 }
