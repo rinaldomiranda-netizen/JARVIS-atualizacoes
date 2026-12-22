@@ -1,14 +1,14 @@
 {
-  "versao": "0.7.9",
+  "versao": "0.8.2",
   "windows": {
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS-Desktop-Windows.zip",
-    "sha256": "41088b57f5b078d4543757921b0ad71bad6d8f9f949067c762e1517afb3eb2f5"
+    "sha256": "da6b9203d1f082f376ee0ba14ce563593dd5184701fb282ef257b788b708d5c0"
   },
   "android": {
-    "versionCode": 30,
-    "versao": "0.7.9",
+    "versionCode": 33,
+    "versao": "0.8.2",
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS.apk",
-    "sha256": "7f4f17dbb5b1b78b6af8b3da05c66d7437b029831a1428c829aace035e923251"
+    "sha256": "717e0930c167641ad139aab233e76ed32865f7e32b826791be14506847acc259"
   },
-  "notas": "Computador 0.7.9 e celular 0.7.9."
+  "notas": "Computador 0.8.2 e celular 0.8.2: tira o plim do microfone na escuta contínua."
 }
