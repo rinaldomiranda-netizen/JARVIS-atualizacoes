@@ -1,14 +1,14 @@
 {
-  "versao": "0.8.2",
+  "versao": "0.8.3",
   "windows": {
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS-Desktop-Windows.zip",
-    "sha256": "da6b9203d1f082f376ee0ba14ce563593dd5184701fb282ef257b788b708d5c0"
+    "sha256": "a39f3e74f88f555cb77defefe382b9069a0595311d5873710da733ca6fbc3017"
   },
   "android": {
-    "versionCode": 33,
-    "versao": "0.8.2",
+    "versionCode": 34,
+    "versao": "0.8.3",
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS.apk",
-    "sha256": "717e0930c167641ad139aab233e76ed32865f7e32b826791be14506847acc259"
+    "sha256": "61920a29085312a599f2012b5d1b2c486a463e5fc7b4b0a6706a6172e866ef44"
   },
-  "notas": "Computador 0.8.2 e celular 0.8.2: tira o plim do microfone na escuta contínua."
+  "notas": "Computador 0.8.3 e celular 0.8.3: GPS realístico (diga: Jarvis, me leva para...). Precisa da chave gratuita do OpenRouteService na área Desenvolvedor."
 }
