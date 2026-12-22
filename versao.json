@@ -1,14 +1,14 @@
 {
-  "versao": "0.8.3",
+  "versao": "0.8.4",
   "windows": {
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS-Desktop-Windows.zip",
-    "sha256": "a39f3e74f88f555cb77defefe382b9069a0595311d5873710da733ca6fbc3017"
+    "sha256": "e27002c7394daa6b780fc86a1391bcc3482fef422701b7741f0714d2bdaf9833"
   },
   "android": {
-    "versionCode": 34,
-    "versao": "0.8.3",
+    "versionCode": 35,
+    "versao": "0.8.4",
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS.apk",
-    "sha256": "61920a29085312a599f2012b5d1b2c486a463e5fc7b4b0a6706a6172e866ef44"
+    "sha256": "9cc84eab7094f8b3c0c261c0bc338da71d10d7217070a5acbf014d604c726eda"
   },
-  "notas": "Computador 0.8.3 e celular 0.8.3: GPS realístico (diga: Jarvis, me leva para...). Precisa da chave gratuita do OpenRouteService na área Desenvolvedor."
+  "notas": "Computador 0.8.4 e celular 0.8.4: GPS corrigido (o serviço de rotas mudou de endereço; acabou o erro 410)."
 }
