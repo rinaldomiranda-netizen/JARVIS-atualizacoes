@@ -2,13 +2,13 @@
   "versao": "0.8.5",
   "windows": {
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS-Desktop-Windows.zip",
-    "sha256": "4f9e8f91786b35e546ba2ab761a481cf78eaddd401bf88f035009e3b0bcfbde8"
+    "sha256": "5db7a6c05029e29a76c98385b32f65c39e447786f36f53fac862e6a7d5313e0a"
   },
   "android": {
-    "versionCode": 40,
-    "versao": "0.8.9",
+    "versionCode": 41,
+    "versao": "0.9.0",
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS.apk",
-    "sha256": "f040de416ba396f52caa0d8fbb7c738af0ce4e162211e79e6c83b5844cb2208f"
+    "sha256": "d3b2455c69d245cb5b94a5d15c2649e29598e41fff598b10931cc0a43b00a1dd"
   },
-  "notas": "Computador 0.8.5 e celular 0.8.9: GPS com traçado estável na câmera, ruas visíveis no mapa e painel compacto."
+  "notas": "Computador 0.8.5 e celular 0.9.0: GPS gira com o celular (em pé e deitado), com o painel em coluna à esquerda quando deitado."
 }
