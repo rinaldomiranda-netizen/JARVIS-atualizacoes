@@ -2,13 +2,13 @@
   "versao": "0.8.5",
   "windows": {
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS-Desktop-Windows.zip",
-    "sha256": "5db7a6c05029e29a76c98385b32f65c39e447786f36f53fac862e6a7d5313e0a"
+    "sha256": "e967f04ee7c969ea05d68413371907a27c67dcb7ce79fd83bdff71e5646c8107"
   },
   "android": {
-    "versionCode": 41,
-    "versao": "0.9.0",
+    "versionCode": 42,
+    "versao": "0.9.1",
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS.apk",
-    "sha256": "d3b2455c69d245cb5b94a5d15c2649e29598e41fff598b10931cc0a43b00a1dd"
+    "sha256": "69890919207609d343e7db74b070b3f1528e3731c42d2f6af869a443b4d4f431"
   },
-  "notas": "Computador 0.8.5 e celular 0.9.0: GPS gira com o celular (em pé e deitado), com o painel em coluna à esquerda quando deitado."
+  "notas": "Computador 0.8.5 e celular 0.9.1: reconhecimento da câmera do GPS melhorado (pessoas, motos e carros de mais longe; ajuda à noite) e tempo visível com o celular deitado."
 }
