@@ -2,13 +2,13 @@
   "versao": "0.8.4",
   "windows": {
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS-Desktop-Windows.zip",
-    "sha256": "e27002c7394daa6b780fc86a1391bcc3482fef422701b7741f0714d2bdaf9833"
+    "sha256": "bb7aa488f85f5b84a402ba24eddb445cf88e23d528fe908141802f48c3978f39"
   },
   "android": {
-    "versionCode": 35,
-    "versao": "0.8.4",
+    "versionCode": 37,
+    "versao": "0.8.6",
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS.apk",
-    "sha256": "9cc84eab7094f8b3c0c261c0bc338da71d10d7217070a5acbf014d604c726eda"
+    "sha256": "e8063f5d28bf4fbe7cd43d80e2b6e649b0fa273c055fe9d84908bfe872b874e3"
   },
-  "notas": "Computador 0.8.4 e celular 0.8.4: GPS corrigido (o serviço de rotas mudou de endereço; acabou o erro 410)."
+  "notas": "Computador 0.8.4 e celular 0.8.6: Modo Casa pelo GPS (sai quando você sai de casa e entra mais rápido quando chega)."
 }
