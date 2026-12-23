@@ -2,13 +2,13 @@
   "versao": "0.8.5",
   "windows": {
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS-Desktop-Windows.zip",
-    "sha256": "e967f04ee7c969ea05d68413371907a27c67dcb7ce79fd83bdff71e5646c8107"
+    "sha256": "749268be8b2131d322d416d50ad361eeb640503d88c2dce926bdac994bcab722"
   },
   "android": {
-    "versionCode": 42,
-    "versao": "0.9.1",
+    "versionCode": 43,
+    "versao": "0.9.2",
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS.apk",
-    "sha256": "69890919207609d343e7db74b070b3f1528e3731c42d2f6af869a443b4d4f431"
+    "sha256": "bed0cf9c0593437f7e0ca91cce28af70a33b31d33380572e195abd3d39ad3244"
   },
-  "notas": "Computador 0.8.5 e celular 0.9.1: reconhecimento da câmera do GPS melhorado (pessoas, motos e carros de mais longe; ajuda à noite) e tempo visível com o celular deitado."
+  "notas": "Computador 0.8.5 e celular 0.9.2: Modo Casa reconhece o Wi-Fi de casa no próprio celular e liga mais fácil ao chegar."
 }
