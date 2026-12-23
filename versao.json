@@ -1,14 +1,14 @@
 {
-  "versao": "0.8.4",
+  "versao": "0.8.5",
   "windows": {
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS-Desktop-Windows.zip",
-    "sha256": "bb7aa488f85f5b84a402ba24eddb445cf88e23d528fe908141802f48c3978f39"
+    "sha256": "efe0222437bb822c2a1f976b001cf0332c71134654c3a5cb40a627bd935e2ded"
   },
   "android": {
-    "versionCode": 37,
-    "versao": "0.8.6",
+    "versionCode": 39,
+    "versao": "0.8.8",
     "url": "https://raw.githubusercontent.com/rinaldomiranda-netizen/JARVIS-atualizacoes/main/JARVIS.apk",
-    "sha256": "e8063f5d28bf4fbe7cd43d80e2b6e649b0fa273c055fe9d84908bfe872b874e3"
+    "sha256": "a279ba7c499a68adaeb502eefa81f338acedbb0aa77046ebcfa08ee3441ae3b1"
   },
-  "notas": "Computador 0.8.4 e celular 0.8.6: Modo Casa pelo GPS (sai quando você sai de casa e entra mais rápido quando chega)."
+  "notas": "Computador 0.8.5 e celular 0.8.8: GPS novo (mapa de navegação, caminho desenhado na pista pela câmera, avisos de manobra, reconhecimento de pessoas, animais, veículos e placas) e Modo Casa pelo GPS."
 }
